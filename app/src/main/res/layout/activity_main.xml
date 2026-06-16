@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="136dp"
+        android:layout_height="137dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/restaurant"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvRestaurantTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menú del Día"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/ivLogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <ImageView
+        android:id="@+id/ivCompleto"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/completo"
+        app:layout_constraintTop_toBottomOf="@id/tvRestaurantTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvCompleto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Completo Italiano"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        app:layout_constraintTop_toTopOf="@id/ivCompleto"
+        app:layout_constraintStart_toEndOf="@id/ivCompleto"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/tvCompletoCantLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cant."
+        app:layout_constraintTop_toBottomOf="@id/tvCompleto"
+        app:layout_constraintStart_toStartOf="@id/tvCompleto"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/etCompletoCant"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:text="0"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvCompletoCantLabel"
+        app:layout_constraintStart_toEndOf="@id/tvCompletoCantLabel"
+        android:layout_marginStart="8dp" />
+
+    <TextView
+        android:id="@+id/tvCompletoSubtotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/ivCompleto"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp" />
+
+    <ImageView
+        android:id="@+id/ivPorotos"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/porotos"
+        app:layout_constraintTop_toBottomOf="@id/ivCompleto"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvPorotos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Plato de Porotos"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        app:layout_constraintTop_toTopOf="@id/ivPorotos"
+        app:layout_constraintStart_toEndOf="@id/ivPorotos"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/tvPorotosCantLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cant."
+        app:layout_constraintTop_toBottomOf="@id/tvPorotos"
+        app:layout_constraintStart_toStartOf="@id/tvPorotos"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/etPorotosCant"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:text="0"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvPorotosCantLabel"
+        app:layout_constraintStart_toEndOf="@id/tvPorotosCantLabel"
+        android:layout_marginStart="8dp" />
+
+    <TextView
+        android:id="@+id/tvPorotosSubtotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/ivPorotos"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp" />
+
+    <ImageView
+        android:id="@+id/ivSalmon"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/salmon"
+        app:layout_constraintTop_toBottomOf="@id/ivPorotos"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvSalmon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Salmón a la Plancha"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        app:layout_constraintTop_toTopOf="@id/ivSalmon"
+        app:layout_constraintStart_toEndOf="@id/ivSalmon"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/tvSalmonCantLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cant."
+        app:layout_constraintTop_toBottomOf="@id/tvSalmon"
+        app:layout_constraintStart_toStartOf="@id/tvSalmon"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/etSalmonCant"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:text="0"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvSalmonCantLabel"
+        app:layout_constraintStart_toEndOf="@id/tvSalmonCantLabel"
+        android:layout_marginStart="8dp" />
+
+    <TextView
+        android:id="@+id/tvSalmonSubtotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/ivSalmon"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp" />
+
+    <TextView
+        android:id="@+id/tvComidaLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Comida"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/tvPropinaLabel"
+        app:layout_constraintEnd_toStartOf="@id/tvComidaTotal"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvComidaTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0"
+        app:layout_constraintBottom_toTopOf="@id/tvPropinaTotal"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <Switch
+        android:id="@+id/swPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        app:layout_constraintBottom_toTopOf="@id/tvTotalLabel"
+        app:layout_constraintEnd_toStartOf="@id/tvPropinaLabel"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvPropinaLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Propina"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/tvTotalLabel"
+        app:layout_constraintEnd_toStartOf="@id/tvPropinaTotal"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvPropinaTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0"
+        app:layout_constraintBottom_toTopOf="@id/tvTotalFinal"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvTotalLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TOTAL"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tvTotalFinal"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="80dp" />
+
+    <TextView
+        android:id="@+id/tvTotalFinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="80dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
